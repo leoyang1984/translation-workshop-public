@@ -1,0 +1,14 @@
+# 源电子书（自带、受版权保护，绝不入库）
+sources/*
+!sources/.gitkeep
+
+# 提取与翻译产物（受版权保护的书内容，绝不入库）
+books/*
+!books/.gitkeep
+
+# 常见杂项
+__pycache__/
+*.pyc
+.DS_Store
+.venv/
+venv/
